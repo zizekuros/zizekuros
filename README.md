@@ -19,7 +19,7 @@
 
 <h3>My Latest Posts & Articles</h3>
 <ul>
-<li><a href="https://www.linkedin.com/posts/povio_povio-aiagents-chiefofstaff-activity-7533886978652631040-BpOE" target="_blank">AI Chief of Staff: How I Keep AI Agents Under Control (feature by Povio)</a></li>
+<li><a href="https://www.linkedin.com/posts/povio_povio-aiagents-chiefofstaff-activity-7533886978652631040-BpOE" target="_blank">AI Chief of Staff: How I Keep AI Agents Under Control</a></li>
 <li><a href="https://povio.com/blog/maximizing-cloud-potential-key-strategies-for-success" target="_blank">Maximizing Cloud Potential: Key Strategies for Success</a></li>
 <li><a href="https://www.linkedin.com/posts/zizekuros_hte-infokom-tv-activity-7260607747535110144-JDLc?utm_source=share&utm_medium=member_desktop" target="_blank">Unlocking the Power of Addressable TV: Who's In, Who's Out, and Why It Matters</a></li>
 <li><a href="https://medium.com/@zizek.uros/how-i-solved-the-kaggles-titanic-ml-challenge-using-snowflake-classification-model-5e249563a79e" target="_blank">How I Solved the Kaggle's Titanic ML Challenge Using Snowflake Classification Model</a></li>
